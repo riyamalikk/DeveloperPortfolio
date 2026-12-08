@@ -1,11 +1,9 @@
-# REST API and JSON
+# Screenshots
 
-`fetch_posts.py` uses Python's standard library to request five sample posts from JSONPlaceholder and writes formatted JSON to `api_response.json`.
+This folder contains the screenshots supplied for the project:
 
-Run from the repository root:
+- `system_profile_output.jpeg` — terminal output for the Linux system profile workflow.
+- `linux_commands_output.jpeg` — terminal output for Linux command demonstrations.
+- `linkedin_profile.jpeg` — LinkedIn profile screenshot supplied by the project owner.
 
-```bash
-python API/fetch_posts.py
-```
-
-An internet connection is required. If the request fails, check the connection and run it again. The committed JSON file is a placeholder until you fetch a fresh response.
+These are the supplied screenshots; run the scripts locally to capture any additional outputs required by the final rubric.
