@@ -1,0 +1,8 @@
+[
+  {
+    "userId": 1,
+    "id": 1,
+    "title": "sample response placeholder — run fetch_posts.py to replace this file with live API data",
+    "body": "This file is intentionally a placeholder because API response contents can change. Run python API/fetch_posts.py while connected to the internet to fetch the current sample posts."
+  }
+]
